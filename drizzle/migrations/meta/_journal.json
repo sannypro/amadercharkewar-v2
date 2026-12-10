@@ -1,0 +1,272 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793754705903,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793933821228,
+      "tag": "0001_phase3_profiles_settings_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794192217751,
+      "tag": "0002_phase35_cms_rbac",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1794273436932,
+      "tag": "0003_phase4_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794273482430,
+      "tag": "0004_phase4_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794273505399,
+      "tag": "0005_phase4_evidence_storage",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1794273664329,
+      "tag": "0006_phase4_question_publish_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1794273686358,
+      "tag": "0007_phase4_fix_answer_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1794273848326,
+      "tag": "0008_phase4_drop_old_submit_overload",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1794273890803,
+      "tag": "0009_phase4_fix_search_path",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1794274179212,
+      "tag": "0010_phase4_email_empty_string",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1794275365342,
+      "tag": "0011_phase4_1_control_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1794275403219,
+      "tag": "0012_phase4_1_control_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1794275432089,
+      "tag": "0013_phase4_1_audit_trigger_flexible",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1794275831693,
+      "tag": "0014_phase4_1_announcement_defaults",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1794278836844,
+      "tag": "0015_phase5_security_and_models",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1794279048544,
+      "tag": "0016_phase5_private_grants",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1794279251721,
+      "tag": "0017_phase5_workflow_and_validation",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1794279670215,
+      "tag": "0018_phase5_citizen_read_receipts",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1794280027830,
+      "tag": "0019_phase5_preserve_eight_digit_pins",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1794280410344,
+      "tag": "0020_contact_content_owner_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1794281365880,
+      "tag": "0021_evidence_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1794283215355,
+      "tag": "0022_website_content_inventory_and_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1794356102626,
+      "tag": "0023_citizen_own_complaints_and_verified_guest_link",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1794442340534,
+      "tag": "0024_complaint_read_receipts_cascade",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1794443052222,
+      "tag": "0025_website_content_children_cascade",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1794533943999,
+      "tag": "0026_audit_staff_roles_and_civic_delete_relations",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1794533965180,
+      "tag": "0027_media_bucket_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1794534049296,
+      "tag": "0028_project_library_image",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1794618440536,
+      "tag": "0029_secure_upload_ownership_and_audit_diffs",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1794618531562,
+      "tag": "0030_disable_anonymous_media_listing",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1794710744007,
+      "tag": "0031_news_editorial_collection",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1794892300353,
+      "tag": "0032_phase6_module_write_permissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1795921019896,
+      "tag": "0033_stage3_bounded_public_search_and_notification_snapshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1796461963036,
+      "tag": "0034_news_collection_atomic_progress",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1796462054396,
+      "tag": "0035_news_nullable_candidate_rpc",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1796601884986,
+      "tag": "0036_citizen_submission_spam_guards",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1796602006251,
+      "tag": "0037_citizen_submission_optional_guest_identity",
+      "breakpoints": true
+    }
+  ]
+}
