@@ -1,0 +1,2 @@
+ALTER TABLE public.website_content_drafts DROP CONSTRAINT website_content_drafts_content_id_fkey, ADD CONSTRAINT website_content_drafts_content_id_fkey FOREIGN KEY (content_id) REFERENCES public.website_content(id) ON DELETE CASCADE;
+ALTER TABLE public.website_content_revisions DROP CONSTRAINT website_content_revisions_content_id_fkey, ADD CONSTRAINT website_content_revisions_content_id_fkey FOREIGN KEY (content_id) REFERENCES public.website_content(id) ON DELETE CASCADE;

@@ -1,0 +1,1 @@
+DROP POLICY "media public site files" ON storage.objects;
