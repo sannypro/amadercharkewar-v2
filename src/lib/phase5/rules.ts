@@ -1,0 +1,9 @@
+import { z } from 'zod';
+export function safeUrl(value: string) { if (value.startsWith('/') && !value.startsWith('//')) return value; try { const u = new URL(value); return ['https:', 'mailto:', 'tel:'].includes(u.protocol) ? value : ''; } catch { return ''; } }
+export const contactSchema = z.object({name:z.string().trim().min(1).max(100),email:z.string().trim().email().max(254),phone:z.string().max(40).default(''),subject:z.string().trim().min(1).max(200),body:z.string().trim().min(10).max(5000),key:z.string().uuid(),website:z.string().max(0).default('')});
+export type FinanceRow={id:string;kind:string;amount:number|string|null;is_published:boolean;verification_status:string;workflow_state?:string;scope_key?:string|null;fiscal_year:string};
+export function financialTotal(rows:FinanceRow[],kind:string):number|null { const matching=rows.filter(r=>r.kind===kind && r.is_published && r.verification_status==='verified' && !['draft','rejected','archived'].includes(r.workflow_state??'published')); const unique=[...new Map(matching.map(r=>[r.id,r])).values()].filter(r=>r.amount!==null); return unique.length?unique.reduce((s,r)=>s+Number(r.amount),0):null; }
+export function remainingBalance(rows:FinanceRow[]):number|null { const scopes=new Set(rows.map(r=>`${r.fiscal_year}:${r.scope_key??''}`)); if(scopes.size!==1 || rows.some(r=>!r.scope_key))return null; const released=financialTotal(rows,'released'),spent=financialTotal(rows,'expenditure'); return released===null||spent===null?null:released-spent; }
+export const workflowLabels:Record<string,string>={draft:'খসড়া',submitted:'পর্যালোচনার জন্য জমা',under_review:'যাচাইাধীন',awaiting_approval:'অনুমোদনের অপেক্ষায়',changes_requested:'সংশোধন প্রয়োজন',published:'প্রকাশিত',rejected:'প্রত্যাখ্যাত',archived:'আর্কাইভ'};
+
+export function validPin(pin:unknown):boolean{return typeof pin==='string'&&/^[0-9]{4,8}$/.test(pin);}
