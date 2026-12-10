@@ -1,0 +1,1 @@
+DO $$ DECLARE d text; BEGIN SELECT pg_get_functiondef(oid) INTO d FROM pg_proc WHERE pronamespace='public'::regnamespace AND proname='verify_complaint_pin'; EXECUTE replace(d,'^[0-9]{4,6}$','^[0-9]{4,8}$'); END $$;
